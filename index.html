@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Web journal</title>
+    <style>
+        body {
+            font-family: Times New Roman;
+            background-color: #ffe4e1;
+            margin: 15px;
+            padding: 10px;
+        }
+
+        header {
+            font-family: Times New Roman;
+            color: hotpink;
+            background-color: #ffe4e1;
+            border: 10px groove #db7093;
+            margin: 10px;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #afeeee;
+            text-align: center;
+            padding: 10px;
+            font-size: 20px;
+            font-family: times new roman;
+            margin: 20px;
+            border: 3px dashed #3e9cba;
+        }
+
+        nav a {
+            color: #2f85ba;
+            font-family: times new roman;
+            border: 3px groove #3eabba;
+            text-align: center;
+            margin: 20px;
+            height: 30px;
+            padding: 10px;
+            width: auto;
+            text-decoration: none; 
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        #entries {
+            max-width: 820px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .entry {
+            background-color: lightcyan;
+            margin: 10px;
+            padding: 40px;
+            border: 2px dashed #5eacbb;
+            box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            
+        }
+
+        .entry h2, h4 {
+            margin-top: 10px;
+            font-family: Times New Roman;
+            color: royalblue; 
+            text-align: center;
+            
+        }
+
+        .entry small {
+            text-align: center;
+            color: darkblue;
+            display: block; 
+        }
+
+        footer {
+            background-color: navajowhite;
+            color: peru;
+            text-align: center;
+            padding: 10px;
+        }
+
+        @media screen and (max-width: 600px) { 
+            nav a {
+                display: block;
+                margin: 10px auto; 
+                width: 240px;
+                height: auto;
+            }
+        }
+
+        #home {
+            background: lightcyan;
+            width: auto;
+            text-align: center;
+            padding: 20px; 
+            margin: 15px;
+            border: 2px solid #2ba3aa;
+        }
+        
+        #about  {
+       border: 3px groove #2ba3aa;
+       background-color:lightcyan;
+       margin:10px;
+       padding:10px;
+       font-family:bold;
+       color: royalblue;
+       text-align:center;
+       font-family: Times New Roman;
+    }
+    
+    #contact {
+       border: 4px outset hotpink;
+       background-color: mistyrose;
+       margin:10px;
+       padding:30px;
+       color:hotpink;
+       text-align: center;
+    }
+
+        
+        .ict-club-section h3 
+            color: darkturquoise;
+            font-size: 30px;
+            text-align: center;
+        }
+
+        .about-club {
+            font-family: Times New Roman, serif;
+            color: darkblue;
+            font-size: 15px;
+            width: 80%;
+            text-align: center;
+            margin: 10px auto;
+        }
+
+        .announce-box {
+            width: 80%;
+            margin: 20px auto;
+            border: 2px solid blue;
+            padding: 15px;
+            text-align: left; 
+        }
+
+        .announce-box h2 {
+            color: navy;
+        }
+
+        .announce-box p {
+            font-size: 14px;
+        }
+
+        .button {
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            padding: 15px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 8px;
+            margin-left: 10px;
+        }
+
+        .button:hover {
+            background-color: #45a049;
+        }
+
+       
+        .title {
+            background-color: paleturquoise;
+            border: 3px solid darkcyan;
+            text-align: center;
+            font-family: cursive;
+            color: lightseagreen;
+            margin: 5px;
+        }
+
+        .character {
+            background-color: lavender;
+            border: 3px double orchid;
+            height: 70px;
+            width: 180px;
+            margin: 10px auto; 
+            text-align: center;
+            font-family: fantasy;
+            color: mediumpurple;
+            font-size: 15px;
+        }
+
+        .setting {
+            background-color: lightyellow;
+            border: 3px dashed darkgoldenrod;
+            text-align: center;
+            margin: 10px auto; 
+            font-family: fantasy;
+            color: darkgoldenrod;
+        }
+
+        .conflict {
+            background-color: mistyrose;
+            border: 3px solid palevioletred;
+            margin: 12px auto; 
+            text-align: center;
+            font-family: fantasy;
+            color: palevioletred;
+            font-size: 15px;
+            height: auto; 
+            padding: 2px;
+            width: 80%; 
+        }
+
+        .lesson {
+            border: 3px double darkblue;
+            background-color: lightblue;
+            margin: 10px auto; 
+            padding: 3px;
+            font-family: fantasy;
+            color: darkblue;
+            text-align: center;
+            width: 80%; 
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>MY WEB JOURNAL</h1>
+        <p> ACTIVITIES IN COMPUTER</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#entries">Entries</a>
+        <a href="#contact">Contacts</a>
+    </nav>
+
+    <section id="home">
+        <article id="home">
+          <h4>This Web Journal is a compilation of activities done in TLE-Computer under our subject teacher, Ma'am Raya. Further into the journal, it will show throwbacks of the previous activities.</h4>
+        </article>
+    </section>
+    
+    <section id="about">
+        <article id="about">
+           <h4>★INFORMATION ABOUT ME★</h4> 
+           <section id="about">
+    <article class="about">
+<p>Name: Sharyl Anaya</p>
+</article>
+</section>
+
+<section id="about">
+    <article class="about">
+<p>Gender: Female</p>
+</article>
+</section>
+
+<section id="about">
+    <article class="about">
+<p>Purok 4, Sinakayanan, Catigbian, Bohol</p>
+</article>
+</section>
+
+<section id="about">
+    <article class="about">
+<p>Age: 15 years old</p>
+</article>
+</section>
+
+<section id="about">
+    <article class="about">
+<p>Birth Date: December 2, 2010</p>
+</article>
+</section>
+
+<section id="about">
+    <article class="about">
+<p>Studying at: IMMACULATE MARY ACADEMY</p>
+</article>
+</section></>
+            
+        </article>
+    </section>
+    
+    <section id="contact">
+    <article="contact">
+<h2>Contacts</h2>        
+<small>Phone Number:</small>
+<p>09629742889</p>
+<small>Gmail:</small>
+<p>anaya.sharyl@gmail.com</p>
+<small>Facebook:</small>
+<p>Sharyl Anaya</p>
+<small>Instagram</small>
+<p>frnche.s</p>
+</article>
+</section>
+
+    <section id="entries">
+        <article class="entry">
+            <h2>FIRST QUARTER ACTIVITY</h2>
+            <small>During this activity, I learned how to do basic coding like using ul and li when listing. I've also learned that ul is unordered list and ol is ordered list.</small>
+            <h3>My HTML Button</h3>
+            <button>Click Me!</button>
+            <button>Press Here!</button>
+
+            <h2>My Favorite Foods</h2>
+            <ul>
+                <li>Carbonara</li>
+                <li>Lasagna</li>
+                <li>Fresh lumpia</li>
+            </ul>
+
+            <h2>My Top 5 Goals</h2>
+            <ol>
+                <li>Study well</li>
+                <li>Start opening Art Commissions</li>
+                <li>Start Uploading webtoon</li>
+                <li>Have a stable and high paying job someday</li>
+                <li>Graduate all school levels</li>
+            </ol>
+        </article>
+
+
+        <article class="entry">
+            <h2>THIRD QUARTER ACTIVITY</h2>
+            <small>This is actually a 3rd quarter activity rather than a second. Anyways— this activity also shows basic HTML steps. Join ICT Club now!</small>
+            <div class="ict-club-section"> <!-- Added a div to contain the ICT club content and apply specific styles -->
+                <h3>ICT CLUB ANNOUNCEMENT</h3>
+
+                <p class="about-club">
+                    We're the Grade 9 ICT Club! We help members learn tech stuff like coding, making digital designs, and fixing computers. We have activities every week, and make projects for our school. If you like tech, come join us!
+                </p>
+
+                <div class="announce-box">
+                    <h2>LETS LEARN HTML & CSS!</h2>
+                    <p>
+                        Date: January 16, 2026<br>
+                        Time: 3:00 PM to 4:30 PM<br>
+                        Where: ICT Lab 2<br>
+                        Learn how to make your own simple webpage! We'll give you everything you need. Sign up at the ICT Office or click the button below!
+                    </p>
+                </div>
+
+                <a href="https://ict-club.pages.dev/" class="button">JOIN THE CLUB!</a>
+            </div>
+        </article>
+
+        <article class="entry">
+            <h2>THIRD QUARTER ACTIVITY</h2>
+            <h3>THE LANTERN IN THE STORM</h3>
+            <small>I've learned how to use border and I really enjoyed designing my code and understood how to correctly use Internal CSS. This activity also discuss determination and bravery of a young soul.</small>
+            <div class="title">
+                <h3> THE LANTERN IN THE STORM</h3>
+            </div>
+
+            <div class="character">
+                <h4>CHARACTER:<br>
+                    Eli - a young boy who loves the sea.</h4>
+            </div>
+
+            <div class="setting">
+                <p>SETTING:<br>
+                    In a small coastal village.</p>
+            </div>
+
+
+            <div class="conflict">
+                <p>CONFLICT:<br>
+                    On one evening, a violent storm struck the village and made the lighthouse lights go out.
+                </p>
+            </div>
+
+            <div class="lesson">
+                <p> MORAL LESSON:<br>
+                    •We should never let fear or panic control us and let determination and bravery win.<br>
+                    •We need to be resilient through tough times.<br>
+                    •We should never give up.<br>
+                    •We need to give our all to help our people and community.
+                </p>
+            </div>
+        </article>
+    </section>
+    
+    
+
+    <footer>
+        <p>@MY OWN WEBJOURNAL</p>
+    </footer>
+
+</body>
+</html>
